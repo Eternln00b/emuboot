@@ -35,8 +35,6 @@ Nintendo). Both can be built for emuBoot with their own `setup.sh`.
 | ![Waiting for a button](docs/button-binding.png) | |
 | Remapping a button | |
 
-*Screenshots from the PC test bench, which runs the same interface code.*
-
 ## Getting and building
 
 ```bash

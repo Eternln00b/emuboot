@@ -1,0 +1,27 @@
+# emuBoot : Raspberry Pi 1, 2 et 3 en 32 bits (AArch32)
+#
+# Ce fichier est COMMUN à tous les OS : le firmware ne le lit qu'une fois,
+# au démarrage, avant le sélecteur. Les réglages doivent convenir à tous
+# (ceux d'AdviceOS et de Next SF-Box, repris ici).
+arm_64bit=0
+enable_uart=1
+initial_turbo=60
+disable_splash=1
+hdmi_drive=2
+
+# Mémoire du GPU : celle dont les OS ont besoin (surface EGL plein écran en
+# 1080p) ; le sélecteur, lui, n'utilise qu'un framebuffer simple
+gpu_mem=128
+
+# Le sélecteur, compilé pour le modèle (les noyaux des OS sont dans /os)
+[pi1]
+kernel=kernel.img
+[pi0]
+kernel=kernel.img
+[pi2]
+kernel=kernel7.img
+[pi3]
+kernel=kernel8-32.img
+[pi02]
+kernel=kernel8-32.img
+[all]

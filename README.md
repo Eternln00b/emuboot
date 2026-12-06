@@ -21,8 +21,6 @@ Nintendo). Both can be built for emuBoot with their own `setup.sh`.
 - USB gamepads, with remappable buttons: the D-pad always works.
 - An *Information* page: Pi model, clocks, temperature, memory, SD card,
   display, firmware.
-- Leaves the hardware clean for the system it starts: USB reset, GPU
-  untouched, CPU cores 1 to 3 still parked.
 
 ## Screenshots
 
